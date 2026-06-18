@@ -208,7 +208,7 @@ st.markdown("""
   <div class="hero-cta-row">
     <a class="cta-primary" href="mailto:vigneshpandiya21@gmail.com">&#128233; Get in Touch</a>
     <a class="cta-secondary" href="https://github.com/007VICKY007" target="_blank">&#9889; View GitHub</a>
-    <a class="cta-secondary" href="https://linkedin.com/in/vignesh-pandiya-099b30296" target="_blank">&#128188; LinkedIn</a>
+    <a class="cta-secondary" href="https://www.linkedin.com/in/vignesh-pandiya-g-099b30296/" target="_blank">&#128188; LinkedIn</a>
   </div>
   <div class="hero-stats-row">
     <div class="hero-stat"><div class="hero-stat-num">1+</div><div class="hero-stat-lbl">Years Exp.</div></div>
@@ -535,7 +535,7 @@ st.markdown("""
       <a class="contact-link" href="mailto:vigneshpandiya21@gmail.com">&#128231; vigneshpandiya21@gmail.com</a>
       <a class="contact-link" href="tel:+918428984290">&#128241; +91 84289 84290</a>
       <a class="contact-link" href="https://github.com/007VICKY007" target="_blank">&#9889; GitHub</a>
-      <a class="contact-link" href="https://linkedin.com/in/vignesh-pandiya-099b30296" target="_blank">&#128188; LinkedIn</a>
+      <a class="contact-link" href="https://www.linkedin.com/in/vignesh-pandiya-g-099b30296/" target="_blank">&#128188; LinkedIn</a>
     </div>
   </div>
 </section>
